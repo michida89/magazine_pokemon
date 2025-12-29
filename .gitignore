@@ -1,0 +1,13 @@
+.venv
+.venv/
+.frotend/node_modules
+frontend/node_modules/
+dist
+build
+.DS_Store
+
+/migrations/
+*.pyc
+
+.vscode/
+.idea/

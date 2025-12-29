@@ -1,0 +1,5 @@
+.content__centered{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
